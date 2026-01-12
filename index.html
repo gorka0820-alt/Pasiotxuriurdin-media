@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TxuriUrdin Media</title>
+  <style>
+    :root {
+      --azul: #005baa;
+      --blanco: #ffffff;
+      --gris: #f4f4f4;
+    }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--gris);
+      color: #222;
+    }
+    header {
+      background: var(--azul);
+      color: var(--blanco);
+      padding: 20px;
+    }
+    header h1 {
+      margin: 0;
+    }
+    nav {
+      margin-top: 10px;
+    }
+    nav a {
+      color: var(--blanco);
+      margin-right: 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px;
+    }
+    .posts {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .post {
+      background: var(--blanco);
+      padding: 15px;
+      border-radius: 6px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .post h3 {
+      margin-top: 0;
+      color: var(--azul);
+    }
+    footer {
+      background: #111;
+      color: var(--blanco);
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+    footer a {
+      color: var(--blanco);
+      margin: 0 10px;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>TxuriUrdin Media</h1>
+  <p>Actualidad, crónicas y opinión sobre la Real Sociedad</p>
+  <nav>
+    <a href="#">Inicio</a>
+    <a href="#">Noticias</a>
+    <a href="#">Crónicas</a>
+    <a href="#">Opinión</a>
+    <a href="#">Contacto</a>
+  </nav>
+</header>
+
+<div class="container">
+  <h2>Últimos artículos</h2>
+  <div class="posts">
+    <div class="post">
+      <h3>Crónica: Real Sociedad vs Osasuna</h3>
+      <p>La Real Sociedad se impuso en un partido intenso de Copa del Rey en el Reale Arena...</p>
+      <small>Publicado el 10/01/2026</small>
+    </div>
+    <div class="post">
+      <h3>Previa: El próximo reto liguero</h3>
+      <p>Análisis del próximo compromiso liguero y las claves del partido...</p>
+      <small>Publicado el 08/01/2026</small>
+    </div>
+    <div class="post">
+      <h3>Opinión: El crecimiento del proyecto</h3>
+      <p>Reflexión sobre la evolución del equipo y el rumbo de la temporada...</p>
+      <small>Publicado el 06/01/2026</small>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 TxuriUrdin Media · Medio digital independiente</p>
+  <p>
+    <a href="#">Instagram</a> |
+    <a href="#">X</a> |
+    <a href="#">Contacto</a>
+  </p>
+</footer>
+
+</body>
+</html>
